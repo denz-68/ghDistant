@@ -1,8 +1,9 @@
 Algo HelloWorld {
   fonction principale {
     Créer une fenêtre de titre HELLO_WORLD_TITLE
-    Mettre la dimension à 200, 200
+    Mettre la dimension à 800, 400
     Configurer la fenêtre sur "exitOnClose"
+    Aligner à gauche
 
     Créer un label centré contenant le texte HELLO_WORLD_TEXT
     Créer la couleur bleu
