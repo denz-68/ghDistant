@@ -1,0 +1,17 @@
+Algo HelloWorld {
+  fonction principale {
+    Créer une fenêtre de titre "Hello world"
+    Mettre la dimension à 200, 200
+    Configurer la fenêtre sur "exitOnClose"
+
+    Créer un label centré contenant le texte "Hello world"
+    Créer la couleur jaune
+    Mettre la couleur jaune sur le label
+
+    Créer la couleur de fond blanc
+    Mettre la couleur de fond de la fenêtre à blanc
+
+    Ajouter le label sur la fenêtre
+    Afficher la fenêtre
+  }
+}
