@@ -5,8 +5,8 @@ Algo HelloWorld {
     Configurer la fenêtre sur "exitOnClose"
 
     Créer un label centré contenant le texte HELLO_WORLD_TEXT
-    Créer la couleur jaune
-    Mettre la couleur jaune sur le label
+    Créer la couleur bleu
+    Mettre la couleur bleu sur le label
 
     Créer la couleur de fond blanc
     Mettre la couleur de fond de la fenêtre à blanc
