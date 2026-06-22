@@ -1,0 +1,19 @@
+#!/bin/bash
+
+ROOT_DIR="$(git rev-parse --show-toplevel)"
+cd "$ROOT_DIR" || exit 1
+
+read -r -p "Créer le fichier de suivi du commit (y/[n]) ? " yn < /dev/tty
+yn=${yn:-n}
+
+case "$yn" in
+  [Yy]* )
+    mkdir -p suivi
+    printf 'commit vérifié le %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" > suivi/commitInfo.txt
+    git add suivi/commitInfo.txt
+    ;;
+  * )
+    ;;
+esac
+
+exit 0
